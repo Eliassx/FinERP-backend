@@ -1,18 +1,17 @@
 # ERP Financeiro — Backend (Spring Boot)
 
-API REST em desenvolvimento para um sistema de ERP focado em gestão financeira e orçamentária (Lançamentos, Orçamentos e Contas a Receber), construído com **Java 21** e **Spring Boot** seguindo a arquitetura **MVC**.
+API REST em desenvolvimento para um sistema de ERP focado em gestão financeira e orçamentária (Lançamentos, Orçamentos e Contas a Receber), construído com **Java 25** e **Spring Boot** seguindo a arquitetura **MVC**.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Java 21**
+* **Java 25**
 * **Spring Boot** (Maven)
 * **Spring Web** (API REST e servidor Tomcat embutido)
 * **Spring Data JPA / Hibernate** (ORM e comunicação com o banco)
 * **H2 Database** (Banco de dados relacional em memória para desenvolvimento)
 * **Lombok** (Redução de código *boilerplate* como getters, setters e construtores)
-* **Spring Boot DevTools** (Reinicialização automática durante o desenvolvimento)
 
 ---
 
